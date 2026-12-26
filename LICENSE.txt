@@ -1,5 +1,5 @@
 ﻿WiFi Monitor — Software License Agreement
-Version 2.8
+Version 2.9
 
 Owner and developer:
 Mohamed Tarek Ahmed Abdelmageed
@@ -41,7 +41,8 @@ For questions, permission requests, or a copy for someone else, contact the owne
 The software works in full for 14 days, free of charge; after that it needs an activation code from the owner. The code is paid for once and does not expire. A code opens the main program on one PC, and the other PCs and phones linked to it in the same house need none. You may download the trial from the owner's page and try it on your own devices.
 When the trial ends without a code, the software closes its screen, House and the widget, and goes on recording usage on your device only, so it is there when you activate. If you don't want that, quit it or uninstall it.
 The code is tied to a number made from the mainboard's identifier (or Windows' own, if the board has none). That number is never sent by itself; the owner gets it only if you send it, as in the WhatsApp message. The day the trial began and the code are kept on your device, with a copy in the Windows registry that stays after uninstalling, so that installing again doesn't lose your activation.
-After reinstalling Windows the same code usually still works. If you change the PC or its mainboard, contact the owner.
+New versions install over the old one and the code goes on working. After reinstalling Windows the same code usually still works. If you change the PC or its mainboard, contact the owner.
+To know whether there is a newer version, the software asks its download page on GitHub once a day for the latest version's number. The question carries nothing about you or your usage; like any website, GitHub sees your internet address. A new version is never downloaded or installed unless you ask for it.
 
 9) Third-party components
 The software uses open-source libraries, each under its own licence and not covered by the restrictions of section 3. Their names and licences are in THIRD-PARTY.txt in the program's folder.
