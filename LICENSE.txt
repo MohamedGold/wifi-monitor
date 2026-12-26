@@ -1,0 +1,47 @@
+﻿WiFi Monitor — Software License Agreement
+Version 2.8
+
+Owner and developer:
+Mohamed Tarek Ahmed Abdelmageed
+Also known as: Mohamed Gold
+Contact (WhatsApp): +20 120 505 6806
+
+Copyright (C) 2026 Mohamed Tarek Ahmed Abdelmageed. All rights reserved.
+
+Please read this agreement carefully. By choosing "I accept" and installing or using the software, you agree to all of its terms. If you do not agree, choose "I do not accept" and do not install the software.
+
+1) Ownership
+This software, including all of its files, design, code and name, is owned solely by Mohamed Tarek Ahmed Abdelmageed. This agreement grants you a right to use it only; it does not transfer any ownership to you.
+
+2) Permitted use
+You may use the software for personal use on your own devices, provided you received your copy from the owner or with the owner's permission.
+
+3) Restrictions
+Without the owner's prior written permission, you may not:
+  a. Give, send or copy the software to anyone else, whether free or paid.
+  b. Upload it to any website, group or app, or distribute it in any way.
+  c. Sell, rent or use it for any commercial purpose.
+  d. Modify, decompile or reverse engineer it, or make a modified version of it.
+  e. Remove or change the owner's name or copyright notice in the software or its files.
+
+4) Breach
+Any breach of these terms automatically ends this license. You must then stop using the software and delete all copies you have. The owner reserves the right to take any legal action to protect his rights and to claim compensation for any damage.
+
+5) Warranty and liability
+The software is provided "as is", without warranty of any kind. The figures it shows are estimates and may differ slightly from your internet provider's. The owner is not liable for any damage or loss arising from the use of, or inability to use, the software.
+
+6) Privacy
+The software stores usage data on your own device and does not send it over the internet to anyone, not even the owner. To know whether the internet is working, it opens a tiny connection every few seconds to two public addresses (1.1.1.1 and 8.8.8.8) and sends no data in it. To know which program uses the internet, Windows tells it the names of the programs that start and how much data they use, not what's in it. When nothing is moving it sends one empty byte to the router, to check that Windows is still telling. The version for the other PCs looks for the main PC on the same network and asks to join its House, sending it the device's name, its type and an identifier for it. Once accepted, it sends the device's usage on the home network and the names and icons of the programs, but not the websites. You can hide the program names. When the device's owner turns House on, the software allows itself in Windows Firewall for devices on the local network only, and removes any saved block on itself. The version for the other PCs and the phone app look for the main PC with a tiny question to the local network's addresses, with no data about you in it.
+The phone app: once linked with the code, it sends the main PC, over the home network, the phone's name, an identifier for it, its usage on the home Wi-Fi and whether its screen is on, plus the names, icons and usage of its apps if you allow "Usage access". If a home device shares its internet by hotspot, the phone app and the version for the other PCs send the main PC that hotspot's network address and how much passed through it, so it is counted once, on whoever used it; use on any other router isn't sent. It doesn't send websites or anything inside the apps. The location permission is used only to know the home Wi-Fi's name; where you are is never saved or sent. Hiding the numbers on the phone doesn't stop them being sent to the main PC.
+
+7) Contact
+For questions, permission requests, or a copy for someone else, contact the owner on WhatsApp: +20 120 505 6806
+
+8) Trial and activation
+The software works in full for 14 days, free of charge; after that it needs an activation code from the owner. The code is paid for once and does not expire. A code opens the main program on one PC, and the other PCs and phones linked to it in the same house need none. You may download the trial from the owner's page and try it on your own devices.
+When the trial ends without a code, the software closes its screen, House and the widget, and goes on recording usage on your device only, so it is there when you activate. If you don't want that, quit it or uninstall it.
+The code is tied to a number made from the mainboard's identifier (or Windows' own, if the board has none). That number is never sent by itself; the owner gets it only if you send it, as in the WhatsApp message. The day the trial began and the code are kept on your device, with a copy in the Windows registry that stays after uninstalling, so that installing again doesn't lose your activation.
+After reinstalling Windows the same code usually still works. If you change the PC or its mainboard, contact the owner.
+
+9) Third-party components
+The software uses open-source libraries, each under its own licence and not covered by the restrictions of section 3. Their names and licences are in THIRD-PARTY.txt in the program's folder.
